@@ -168,10 +168,11 @@ export const LABS = [
         </linearGradient>
       </defs>
       <polygon points="14,3 25,23 3,23" fill="rgba(56,189,248,0.14)" stroke="url(#hubPrismGrad)" stroke-width="1.8" stroke-linejoin="round" />
-      <line x1="1" y1="16" x2="10" y2="14" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" />
-      <line x1="10" y1="14" x2="19" y2="14" stroke="#38bdf8" stroke-width="1.4" />
-      <line x1="19" y1="14" x2="27" y2="11" stroke="#f472b6" stroke-width="1.4" stroke-linecap="round" />
-      <line x1="19" y1="14" x2="27" y2="17" stroke="#fbbf24" stroke-width="1.4" stroke-linecap="round" />
+      <line x1="1" y1="16" x2="8.5" y2="13" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" />
+      <line x1="8.5" y1="13" x2="19.5" y2="13.8" stroke="#f87171" stroke-width="1.3" />
+      <line x1="8.5" y1="13" x2="20.4" y2="15.5" stroke="#a78bfa" stroke-width="1.3" />
+      <line x1="19.5" y1="13.8" x2="27" y2="16.5" stroke="#f87171" stroke-width="1.4" stroke-linecap="round" />
+      <line x1="20.4" y1="15.5" x2="27" y2="21" stroke="#a78bfa" stroke-width="1.4" stroke-linecap="round" />
     </svg>`,
   },
   {
